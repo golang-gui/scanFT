@@ -11,8 +11,8 @@ import (
 
 	"testing"
 
-	. "github.com/srwiley/rasterx"
-	. "github.com/srwiley/scanFT"
+	. "github.com/golang-gui/rasterx"
+	. "github.com/golang-gui/scanFT"
 	"golang.org/x/image/math/fixed"
 )
 
